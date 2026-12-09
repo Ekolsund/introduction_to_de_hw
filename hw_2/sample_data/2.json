@@ -1,0 +1,111 @@
+{
+  "countries": [
+    {
+      "id": "BRA",
+      "name": "Brazil",
+      "region": {
+        "id": "LCN"
+      }
+    },
+    {
+      "id": "RUS",
+      "name": "Russian Federation",
+      "region": {
+        "id": "ECS"
+      }
+    },
+    {
+      "id": "WLD",
+      "name": "World",
+      "region": {
+        "id": "NA"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "211998573"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "2.43"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_NY_GDP_MKTP_CD",
+      "OBS_VALUE": "2279920092492.1333"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_NY_GDP_PCAP_CD",
+      "OBS_VALUE": "10713.285687"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "5.97"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "212812405"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_NY_GDP_MKTP_CD",
+      "OBS_VALUE": "2561310169358.743"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_NY_GDP_PCAP_CD",
+      "OBS_VALUE": "17546.609375"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "2.133"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "143513328"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_NY_GDP_MKTP_CD",
+      "OBS_VALUE": "118350166039395.86"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_NY_GDP_PCAP_CD",
+      "OBS_VALUE": "14405.84846"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "4.791333"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2025",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "8215424893"
+    }
+  ]
+}

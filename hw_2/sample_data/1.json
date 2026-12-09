@@ -1,0 +1,93 @@
+{
+  "countries": [
+    {
+      "id": "BRA",
+      "name": "Brazil",
+      "region": {
+        "id": "LCN"
+      }
+    },
+    {
+      "id": "RUS",
+      "name": "Russian Federation",
+      "region": {
+        "id": "ECS"
+      }
+    },
+    {
+      "id": "WLD",
+      "name": "World",
+      "region": {
+        "id": "NA"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_NY_GDP_MKTP_CD",
+      "OBS_VALUE": "2185821610689.3105"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_NY_GDP_PCAP_CD",
+      "OBS_VALUE": "10310.548697"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "6.801"
+    },
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "211998573"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_NY_GDP_MKTP_CD",
+      "OBS_VALUE": "2186462268813.0808"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_NY_GDP_PCAP_CD",
+      "OBS_VALUE": "14961.897461"
+    },
+    {
+      "REF_AREA": "RUS",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "143669648"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_NY_GDP_MKTP_CD",
+      "OBS_VALUE": "111669432109120.61"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_NY_GDP_PCAP_CD",
+      "OBS_VALUE": "13717.090996"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "4.80628"
+    },
+    {
+      "REF_AREA": "WLD",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SP_POP_TOTL",
+      "OBS_VALUE": "8140897523"
+    }
+  ]
+}

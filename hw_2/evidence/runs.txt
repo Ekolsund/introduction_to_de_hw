@@ -1,0 +1,52 @@
+Число строк и уникальность проверялись после каждого запуска.
+
+SELECT count(*) AS rows, count(DISTINCT (country_code, year, indicator)) AS unique_keys
+FROM ods.observations;
+
+run_id=manual__2026-12-09T21:12:08+00:00  batch_id=1  state=success
+file=sample_data/1.json  SHA256=51eaa31b3a9812b3475039a6cd64a2f22b5d144b2201fe2d80f48adb85ee0e62
+  load_stg: success
+    [2026-12-09T21:12:16.725+0000] {world_bank_dag.py:70} INFO - STG: батч 1, наблюдений 11
+  check_batch: success
+    [2026-12-09T21:12:21.427+0000] {world_bank_dag.py:82} INFO - Батч 1 прошёл проверки: 11 уникальных ключей
+  load_ods: success
+    [2026-12-09T21:12:25.761+0000] {world_bank_dag.py:99} INFO - ODS: батч 1 обработан, записано строк: 7
+  ODS rows=7  unique_keys=7
+
+run_id=manual__2026-12-09T21:14:04+00:00  batch_id=2  state=success
+file=sample_data/2.json  SHA256=cb85d7e16a663913b27884c9b26351db3b3c679fe5984cb1c3c425cd6737a0af
+  load_stg: success
+    [2026-12-09T21:14:17.656+0000] {world_bank_dag.py:70} INFO - STG: батч 2, наблюдений 14
+  check_batch: success
+    [2026-12-09T21:14:22.504+0000] {world_bank_dag.py:82} INFO - Батч 2 прошёл проверки: 14 уникальных ключей
+  load_ods: success
+    [2026-12-09T21:14:26.669+0000] {world_bank_dag.py:99} INFO - ODS: батч 2 обработан, записано строк: 10
+  ODS rows=16  unique_keys=16
+
+run_id=manual__2026-12-09T21:17:11+00:00  batch_id=2  state=success
+file=sample_data/2.json  SHA256=cb85d7e16a663913b27884c9b26351db3b3c679fe5984cb1c3c425cd6737a0af
+  load_stg: success
+    [2026-12-09T21:17:22.581+0000] {world_bank_dag.py:70} INFO - STG: батч 2, наблюдений 14
+  check_batch: success
+    [2026-12-09T21:17:26.804+0000] {world_bank_dag.py:82} INFO - Батч 2 прошёл проверки: 14 уникальных ключей
+  load_ods: success
+    [2026-12-09T21:17:31.476+0000] {world_bank_dag.py:92} INFO - ODS: батч 2 уже обработан
+  ODS rows=16  unique_keys=16
+
+run_id=manual__2026-12-09T21:21:10+00:00  batch_id=3  state=failed
+file=sample_data/3.json  SHA256=dbdfa58647acea2884a7615dacf1bb9577a0a35b30d3b6957de423a5b10a5ab5
+  load_stg: success
+    [2026-12-09T21:21:18.834+0000] {world_bank_dag.py:70} INFO - STG: батч 3, наблюдений 1
+  check_batch: failed
+    ValueError: Уровень безработицы находится вне диапазона 0% - 100%: ('BRA', 2024, 'WB_WDI_SL_UEM_TOTL_ZS'), значение 120
+  load_ods: upstream_failed
+  ODS rows=16  unique_keys=16
+
+STG после четырёх запусков
+  batch_id=1  raw_rows=11  processed_dttm=2026-12-09T21:12:25.743860+00:00
+  batch_id=2  raw_rows=14  processed_dttm=2026-12-09T21:14:26.659016+00:00
+  batch_id=3  raw_rows=1  processed_dttm=NULL
+
+Два ключа за 2024 год, полученные во втором пакете
+  BRA  year=2024  indicator=WB_WDI_SP_POP_TOTL  value=211998573  batch_id=2
+  RUS  year=2024  indicator=WB_WDI_SL_UEM_TOTL_ZS  value=2.43  batch_id=2

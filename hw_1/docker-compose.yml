@@ -1,3 +1,5 @@
+name: hw_1_de
+
 services:
   postgres:
     container_name: de_hw_1_postgres

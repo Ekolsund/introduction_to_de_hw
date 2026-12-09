@@ -1,0 +1,19 @@
+{
+  "countries": [
+    {
+      "id": "BRA",
+      "name": "Brazil",
+      "region": {
+        "id": "LCN"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "REF_AREA": "BRA",
+      "TIME_PERIOD": "2024",
+      "INDICATOR": "WB_WDI_SL_UEM_TOTL_ZS",
+      "OBS_VALUE": "120"
+    }
+  ]
+}
